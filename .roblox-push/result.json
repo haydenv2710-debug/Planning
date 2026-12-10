@@ -1,0 +1,41 @@
+{
+  "id": "mxgxytivuarw",
+  "action": "publish",
+  "meta": null,
+  "ok": true,
+  "published": true,
+  "version": 44,
+  "versionType": "Published",
+  "universeId": "4287117024",
+  "placeId": "12156564732",
+  "kind": "rbxlx",
+  "gameName": "NHL manager",
+  "autoProject": null,
+  "packs": [],
+  "packName": null,
+  "blender": null,
+  "voxel": null,
+  "steps": {
+    "prepare": {
+      "ok": true,
+      "detail": "rbxlx: .roblox-push/game.rbxlx"
+    },
+    "stage": {
+      "ok": true,
+      "detail": "0 pack(s): none"
+    },
+    "publish": {
+      "ok": true,
+      "detail": "version 44"
+    },
+    "store": {
+      "ok": true,
+      "detail": "12156564732/base.rbxlx"
+    }
+  },
+  "luau": null,
+  "error": null,
+  "playUrl": "https://www.roblox.com/games/12156564732",
+  "runUrl": "https://github.com/haydenv2710-debug/Planning/actions/runs/48457285375",
+  "seconds": 9.3
+}
